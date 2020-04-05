@@ -2,6 +2,11 @@
 
 A seguir a descrição detalhada do passo-a-passo para contribuir com este projeto:
 
+**1. Crie uma issue para a sua modificação**
+
+A forma mais fácil de contribuir com este projeto é através de sugestões de modificações nas issues. 
+Na aba issues você terá a opção de 4 templates de modificações: Feature request (Para solicitar uma nova funcionalidade), Documentation (Para solicitar documentação em arquivos README, exemplos de uso, wikis e outros), Bug report (Para reportar bugs) e Test requests (Para solicitar testes automatizados de alguma funcionalidade).
+
 **1. Faça o _fork_ do projeto em <https://github.com/Dirack/<TEMPLATE>/fork>**
 
 Este projeto é de código aberto e distribuído sob a lincença GPL3. Ao fazer o fork você automaticamente
