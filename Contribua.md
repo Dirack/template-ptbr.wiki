@@ -9,21 +9,23 @@ Na aba issues você terá a opção de 4 templates de modificações: Feature re
 
 Escolha um template e preencha a descrição da sua solicitação. Não é necessário apagar os títulos em negrito dos templates de issues. Seja o mais claro possível, e aproveite para descrever bem a sua solicitação, utilize imagens e trechos de código se for preciso.
 
-Se a sua contribuição será referente à solução de uma issue que já existe no repositório, pule este passo.
+Se a sua contribuição será referente à solução de uma issue que já existe no repositório, ignore este passo.
 
 **2. Faça o _fork_ do projeto em <https://github.com/Dirack/<TEMPLATE>/fork>**
 
-Se você quiser contribuir incorporando as suas próprias alterações a este projeto, faça um fork para a sua conta no github.
+Se você quiser contribuir incorporando as suas próprias alterações a este projeto, faça um fork para a sua conta no github e leia a Licença de uso.
 
 Este projeto é de código aberto e distribuído sob a lincença GPL3. Ao fazer o fork você automaticamente
 concorda com os termos dispostos nesta Licença de uso.
 
 **3. Crie uma _branch_ para sua modificação.**
 
-No seu fork do projeto crie uma nova branch com um nome que faça referência à issue que voce criou no passo 1 da seguinte maneira (ID é o número da issue): 
+No seu fork do projeto crie uma nova branch com um nome que faça referência à issue que voce criou no passo 1, da seguinte maneira (ID é o número da issue): 
 
-- Se a issue que você criou 'feature/issue/ID' 
-
+- Se a issue que você criou é uma _Feature request_, o nome da branch será 'feature/issue/ID' 
+- Se a issue que você criou é uma _Documentation request_, o nome da branch será 'documentation/issue/ID' 
+- Se a issue que você criou é uma _Test request_, o nome da branch será 'test/issue/ID' 
+- Se a issue que você criou é uma _Bug report_, o nome da branch será 'hotfix/issue/ID' 
 
 Adicione cabeçalhos aos seus códigos fonte ou modifique os cabeçalhos já existentes seguindo o template
 abaixo:
