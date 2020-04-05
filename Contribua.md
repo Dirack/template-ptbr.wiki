@@ -7,15 +7,23 @@ A seguir a descrição detalhada do passo-a-passo para contribuir com este proje
 A forma mais fácil de contribuir com este projeto é através de sugestões de modificações nas issues. 
 Na aba issues você terá a opção de 4 templates de modificações: Feature request (Para solicitar uma nova funcionalidade), Documentation (Para solicitar documentação em arquivos README, exemplos de uso, wikis e outros), Bug report (Para reportar bugs) e Test requests (Para solicitar testes automatizados de alguma funcionalidade).
 
-**1. Faça o _fork_ do projeto em <https://github.com/Dirack/<TEMPLATE>/fork>**
+Escolha um template e preencha a descrição da sua solicitação. Não é necessário apagar os títulos em negrito dos templates de issues. Seja o mais claro possível, e aproveite para descrever bem a sua solicitação, utilize imagens e trechos de código se for preciso.
+
+Se a sua contribuição será referente à solução de uma issue que já existe no repositório, pule este passo.
+
+**2. Faça o _fork_ do projeto em <https://github.com/Dirack/<TEMPLATE>/fork>**
+
+Se você quiser contribuir incorporando as suas próprias alterações a este projeto, faça um fork para a sua conta no github.
 
 Este projeto é de código aberto e distribuído sob a lincença GPL3. Ao fazer o fork você automaticamente
 concorda com os termos dispostos nesta Licença de uso.
 
-**2. Crie uma _branch_ para sua modificação.**
+**3. Crie uma _branch_ para sua modificação.**
 
-Use um nome de branch claro e com contexto. Exemplo, 'feature/saidaProgramaMorseEmJSON' é melhor que
-'feature/morse'.
+No seu fork do projeto crie uma nova branch com um nome que faça referência à issue que voce criou no passo 1 da seguinte maneira (ID é o número da issue): 
+
+- Se a issue que você criou 'feature/issue/ID' 
+
 
 Adicione cabeçalhos aos seus códigos fonte ou modifique os cabeçalhos já existentes seguindo o template
 abaixo:
