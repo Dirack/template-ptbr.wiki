@@ -9,7 +9,7 @@ Na aba issues você terá a opção de 4 templates de modificações: Feature re
 
 Escolha um template e preencha a descrição da sua solicitação. Não é necessário apagar os títulos em negrito dos templates de issues. Seja o mais claro possível, e aproveite para descrever bem a sua solicitação, utilize imagens e trechos de código se for preciso.
 
-Se a sua contribuição é a solução de uma issue que já está definida neste repositório, ignore este passo.
+Se a sua contribuição é a solução de uma issue que já está definida, ignore este passo.
 
 **2. Faça o _fork_ do projeto em <https://github.com/Dirack/<TEMPLATE>/fork>**
 
@@ -20,20 +20,23 @@ concorda com os termos dispostos nesta Licença de uso.
 
 **3. Crie uma _branch_ para sua modificação.**
 
-No seu fork do projeto crie uma nova branch com um nome que faça referência à issue que voce criou no passo 1, da seguinte maneira (ID é o número da issue): 
+No seu fork do projeto, crie uma nova branch com um nome que faça referência à issue que voce criou no passo 1 da seguinte maneira (ID é o número da issue): 
 
 - Se a issue que você criou é uma _Feature request_, o nome da branch será 'feature/issue/ID' 
 - Se a issue que você criou é uma _Documentation request_, o nome da branch será 'documentation/issue/ID' 
 - Se a issue que você criou é uma _Test request_, o nome da branch será 'test/issue/ID' 
 - Se a issue que você criou é uma _Bug report_, o nome da branch será 'hotfix/issue/ID'
-- A branch de desenvolvimento é aberta pelo administrador do repositório, seu nome é 'develop/VERSAO'
-- A branch principal é a master e somente o administrador pode fazer modificações nela
 
-A incorporação das branches ao repositório seguem a seguinte regra de _gitflow_:
+As branches principal e de desenvolvimento também seguem regras de nomeação:
 
-- As branches a seguir são abertas a partir da branch de desenvolvimento e incorporadas nas branches de desenvolvimento da versão atual: Branches features, documentation e test.
+- A branch de desenvolvimento é aberta pelo administrador do repositório, seu nome é 'develop/VERSAO' (Versão é a tag da versão atual que está sendo desenvolvida)
+- A branch principal é a master e somente o administrador pode fazer modificações nesta branch
 
-- As branches a seguir são abertas a partir da master e incorporadas na master: Branches develop e hotfix.
+A incorporação das branches ao repositório seguem a regra do _gitflow_:
+
+- As branches a seguir são abertas e incorporadas nas branches de desenvolvimento da versão atual: Branches features, documentation e test.
+
+- As branches a seguir são abertas e incorporadas na master: Branches develop e hotfix.
 
 - A branch master só recebe modificações de novas versões do repositório provenientes de develop e correções de bug de hotfix
 
@@ -96,13 +99,13 @@ abaixo:
 
 **4. Faça o _Push_ das suas modificações no seu repositório.**
 
-Basta utilizar o comando a seguir para fazer o push das suas alterações já commitadas para a branch correspondente:
+Basta utilizar o comando a seguir para fazer o push das suas alterações já commitadas para a branch correspondente no seu fork  do repositório:
 
 ```sh
 ~$ git push origin feature/issue/3
 ```
 
-Depois de fazer o push para o seu fork do repositório, faça o pull request para a branch correspondente, seguindo a regra descrita no passo 3.
+Depois de fazer o push para o seu fork do repositório, faça o pull request para a branch correspondente deste repositório, seguindo a regra descrita no passo 3.
 
 **5. Crie um novo _Pull Request_ com uma descrição clara de suas modificações.**
 
@@ -112,3 +115,5 @@ utilize imagens e trechos de código para detalhar a sua contribuição sempre q
 Acrescentar exemplos de uso e testes automatizados ao seu Pull Request aumenta a probabilidade de aceitação.
 Não esqueça de documentar estes testes e exemplos em arquivos README e agrupá-los em um diretório
 separado.
+
+Se forem testes automatizados, descreva o resultado esperado, o teste e o critério utilizado para a validação.
