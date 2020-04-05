@@ -1,7 +1,8 @@
 Qualquer sugestão ou problema (bug) encontrado durante a utilização deste material, 
-deve ser reportado na aba [issues](https://github.com/Dirack/<TEMPLATE>/issues) deste repositório.
+deve ser reportado na aba [issues](https://github.com/Dirack/<TEMPLATE>/issues) deste repositório
+em uma issue do tipo _Bug report_.
 
-E deve-se notificar por email os responsáveis pela manutenção do código:
+Após a criação da issue, notificar por email os responsáveis pela manutenção do código:
 
 ```
 	rodolfo_profissional@hotmail.com (Rodolfo Dirack)
@@ -9,7 +10,7 @@ E deve-se notificar por email os responsáveis pela manutenção do código:
 ```
 
 Quando reportar um bug é importante explicitar em que situação este foi produzido
-para que possa ser reproduzido pelo autor, a versão do programa e fornecer toda informação
+para que possa ser reproduzido pelo autor, a versão do programa e do Sistema Operacional e toda informação
 relevante possível.
 
 Quando propor uma sugestão também é importante manter o mesmo nível de clareza a respeito de
